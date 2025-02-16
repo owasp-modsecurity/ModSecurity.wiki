@@ -1046,14 +1046,14 @@ Application namespaces are used to avoid collisions between session IDs and user
 server { 
     linsten 80;
     server_name app1.example.com 
-    SecWebAppId "App1"
+    modsecurity_rules 'SecWebAppId "App1"';
     ... 
 }
 
 server { 
     linsten 80;
     server_name app2.example.com 
-    SecWebAppId "App2"
+    modsecurity_rules 'SecWebAppId "App2"';
     ... 
 }
 </pre>
