@@ -504,6 +504,23 @@ SecMarker BEGIN_HOST_CHECK
 SecMarker END_HOST_CHECK
 </pre>
 
+== SecParseXmlIntoArgs ==
+'''Description:''' Controls how XML processing is done. If you turn it on with <code>On</code> or <code>OnlyArgs</code>, then XML nodes will 
+appear in <code>ARGS</code>. In these cases, the <a href="./#user-content-SecArgumentsLimit>SecArgumentsLimit</a> directive will set the limit to number of loadable arguments.
+
+'''Syntax:''' <code>SecParseXmlIntoArgs Off|On|OnlyArgs </code>
+
+'''Example Usage:''' <code>SecParseXmlIntoArgs Off</code>
+
+'''Scope:''' Any 
+
+'''Version:''' 3.0.15
+
+'''Default:''' default is <code>Off</code>
+
+'''NOTE:''' You must enable this directive with <code>On</code> or <code>OnlyArgs</code> if you want to load XML nodes into <code>ARGS</code>.
+
+
 == SecPcreMatchLimit ==
 '''Description:''' Sets the PCRE match limit for executions of the @rx and @rxGlobal operators.
 
