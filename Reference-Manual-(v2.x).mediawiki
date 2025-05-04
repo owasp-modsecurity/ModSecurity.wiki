@@ -1023,7 +1023,7 @@ This measure is effective against Slow DoS request body attacks. v2.8.0 and newe
 
 == SecParseXmlIntoArgs ==
 '''Description:''' Controls how XML processing is done. If you turn it on with <code>On</code> or <code>OnlyArgs</code>, then XML nodes will 
-appear in <code>ARGS</code>. In these cases, the <a href="./#user-content-SecArgumentsLimit>SecArgumentsLimit</a> directive will set the limit to number of loadable arguments.
+appear in <code>ARGS</code>. In these cases, the <a href="./#user-content-SecArgumentsLimit">SecArgumentsLimit</a> directive will set the limit to number of loadable arguments.
 
 '''Syntax:''' <code>SecParseXmlIntoArgs Off|On|OnlyArgs </code>
 
@@ -3200,6 +3200,7 @@ The following configuration options are supported:
 #'''auditLogParts''' 
 #'''debugLogLevel''' (Supported on libModSecurity: TBI)
 #'''forceRequestBodyVariable'''
+#'''parseXmlIntoArgs''' - controls XML nodes' parsing into <code>ARGS</code>, see <a href="./#user-content-SecParseXmlIntoArgs">SecParseXmlIntoArgs</a>
 #'''requestBodyAccess''' 
 #'''requestBodyLimit''' (Supported on libModSecurity: TBI)
 #'''requestBodyProcessor''' 
