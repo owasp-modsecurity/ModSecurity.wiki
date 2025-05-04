@@ -2150,6 +2150,7 @@ The following configuration options are supported:
 #'''auditLogParts''' 
 #'''debugLogLevel''' - Not supported in ModSecurity v3
 #'''forceRequestBodyVariable''' - Not implemented in ModSecurity v3 (REQUEST_BODY is always populated in v3)
+#'''parseXmlIntoArgs''' - controls XML nodes' parsing into <code>ARGS</code>, see <a href="./#user-content-SecParseXmlIntoArgs">SecParseXmlIntoArgs</a>
 #'''requestBodyAccess''' 
 #'''requestBodyLimit''' - Not supported in ModSecurity v3
 #'''requestBodyProcessor''' 
