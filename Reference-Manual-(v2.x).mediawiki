@@ -1039,6 +1039,32 @@ appear in <code>ARGS</code>. In these cases, the <a href="./#user-content-SecArg
 
 '''NOTE:''' You must enable this directive with <code>On</code> or <code>OnlyArgs</code> if you want to load XML nodes into <code>ARGS</code>.
 
+This is an optional directive that allow the user to load XML payload's nodes into <code>ARGS</code> (and XML tags into <code>ARGS_NAMES</code>). The default value is <code>Off</code>. If the user set it to <code>On</code> then XML nodes will appear in <code>ARGS</code> collection with key <code>xml.tag.chain</code>, but the <code>XML</code> target will fill too. If the value is <code>OnlyArgs</code>, then <code>XML</code> will be empty. Notice that in this case the <a href="./#validatedtd">@validateDTD</a> and <a href="./validateSchema">@validateSchema</a> operators will return with false value (because the <code>XML</code> target is empty).
+
+<a href="./#ctl"><code>ctl:parseXmlIntoArgs</code></a> action's behavior is the same, you can control it during the transaction.
+
+<b>Example</b>
+Consider the XML payload:
+<code>
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <level1>
+        <level2>foo</level2>
+        <level2>bar</level2>
+    </level1>
+</root>
+</code>
+
+This payload will generate value for <code>XML</code> target like this:
+<code>            foo        bar    </code>.
+
+If you turn on this feature, the nodes will apear under <code>ARGS</code>:
+
+<code>Adding XML argument 'xml.root.level1.level2' with value 'foo'
+Adding XML argument 'xml.root.level1.level2' with value 'bar'</code>
+
+(These lines are from debug.log)
+
 == SecRemoteRules ==
 '''Description''': Load rules from a given file hosted on a HTTPS site.
 
