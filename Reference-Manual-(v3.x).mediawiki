@@ -349,10 +349,10 @@ The possible values are:
 ; Serial : Audit log entries will be stored in a single file, specified by SecAuditLog. This is convenient for casual use, but it can slow down the server, because only one audit log entry can be written to the file at any one time.
 ; Concurrent : One file per transaction is used for audit logging. This approach is more scalable when heavy logging is required (multiple transactions can be recorded in parallel).
 
-== SecAuditLogHeader ==
+== SecAuditLogPrefix ==
 '''Description:''' Configures a text that will be prepended to each audit log line.
 
-'''Syntax''': <code>SecAuditLogHeader "text"</code>
+'''Syntax''': <code>SecAuditLogPrefix "text"</code>
 
 '''Version:''' 3.0.15 
 
@@ -366,7 +366,7 @@ SecAuditLog /dev/stdout
 SecAuditLogParts ABHZ
 SecAuditLogType Serial
 SecAuditLogRelevantStatus ^(?:5|4(?!04))
-SecAuditLogHeader "[audit.log]: "
+SecAuditLogPrefix "[audit.log]: "
 </pre>
 
 '''Audit log:''' 
