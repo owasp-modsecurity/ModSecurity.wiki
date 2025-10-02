@@ -924,7 +924,10 @@ Note that is is also possible to use regular expressions in the target specifica
 
 <pre>
 SecRuleUpdateTargetById 981172 "!REQUEST_COOKIES:/^appl1_.*/"
+SecRuleUpdateTargetById 981173 "!REQUEST_COOKIES:'/^(appl1_.*|foo_.*)/'"
 </pre>
+
+Please note that if you want to use grouping in your regular expression, you must enclose it in single quotes.
 
 
 
