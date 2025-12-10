@@ -1227,6 +1227,8 @@ And sometimes you need to look at an array of parameters, each with a slightly d
 
 ; Note : Using ARGS:p will not result in any invocations against the operator if argument p does not exist.
 
+; Note: Matching in the selection operator (both string and regular expression forms) is performed in a case-insensitive manner.
+
 == ARGS_COMBINED_SIZE ==
 Contains the combined size of all request parameters. Files are excluded from the calculation. This variable can be useful, for example, to create a rule to ensure that the total size of the argument data is below a certain threshold. The following rule detects a request whose parameters are more than 2500 bytes long:
 
