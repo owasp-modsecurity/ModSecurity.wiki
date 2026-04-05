@@ -54,7 +54,7 @@ mod_unique_id is packaged with Apache httpd.
 === libapr and libapr-util ===
 libapr and libapr-util - http://apr.apache.org/
 
-=== libpcre ===
+=== libpcre2 ===
 http://www.pcre.org/
 
 === libxml2 ===
@@ -82,14 +82,15 @@ The following few pages will give you more information on benefits of choosing o
 
 == GitHub Access ==
 
-If you want to access the latest version of the module you need to get it from the git repository. The list of changes made since the last stable release is normally available on the web site (and in the file CHANGES). The git repository for ModSecurity is hosted by GitHub (http://www.github.com). You can access it directly or view if through web using this address: https://github.com/SpiderLabs/ModSecurity
+If you want to access the latest version of the module you need to get it from the git repository. The list of changes made since the last stable release is normally available on the web site (and in the file CHANGES). The git repository for ModSecurity is hosted by GitHub (http://www.github.com). You can access it directly or view if through web using this address: https://github.com/owasp-modsecurity/ModSecurity
 
 To download the lastest TRUNK source code to your computer you need to execute the following command:
 
 '''git'''
 <pre>
-$git clone git://github.com/SpiderLabs/ModSecurity.git
-$git checkout remotes/trunk
+$git clone git://github.com/owasp-modsecurity/ModSecurity.git
+$git checkout v2/master
+$git submodule update --init --recursive
 </pre>
 
 
@@ -3012,7 +3013,7 @@ Removes common comments chars (/*, */, --, #).
 
 Removes each occurrence of comment (/* ... */, --, #). Multiple consecutive occurrences of which will not be compressed.
 
-; Note : '''This transformation is known to be unreliable, might cause some unexpected behaviour and could be deprecated soon in a future release. Refer to issue [https://github.com/SpiderLabs/ModSecurity/issues/1207 #1207] for further information.'''.
+; Note : '''This transformation is known to be unreliable, might cause some unexpected behaviour and could be deprecated soon in a future release. Refer to issue [https://github.com/owasp-modsecurity/ModSecurity/issues/1207 #1207] for further information.'''.
 
 == replaceNulls == 
 Replaces NUL bytes in input with space characters (ASCII 0x20).
@@ -3723,7 +3724,7 @@ After initialization takes place, the variable USERID will be available for use 
 
 '''Version:''' 2.x-3.x
 
-'''Supported on libModSecurity:''' Yes - as of 9cb3f2 [https://github.com/SpiderLabs/ModSecurity/commit/9cb3f23b5095cad7dfba8f140a44b9523f2be78b]
+'''Supported on libModSecurity:''' Yes - as of 9cb3f2 [https://github.com/owasp-modsecurity/ModSecurity/commit/9cb3f23b5095cad7dfba8f140a44b9523f2be78b]
 
 '''Example:'''
 <pre>
@@ -4629,7 +4630,7 @@ Also see Processing Phases (above).
 
 = A Recommended Base Configuration =
 
-The recommended configuration file which handles the main ModSecurity directives/settings is available at source code archive, labeled as ''modsecurity.conf-recommended''. It is also available at [https://raw.github.com/SpiderLabs/ModSecurity/master/modsecurity.conf-recommended our git repository]. These items listed on this recommended configuration are the items that the Admin should handle and configure for their own site. These settings should not be including within 3rd party rules files.
+The recommended configuration file which handles the main ModSecurity directives/settings is available at source code archive, labeled as ''modsecurity.conf-recommended''. It is also available at [https://raw.github.com/owasp-modsecurity/ModSecurity/master/modsecurity.conf-recommended our git repository]. These items listed on this recommended configuration are the items that the Admin should handle and configure for their own site. These settings should not be including within 3rd party rules files.
 
 == Impedance Mismatch ==
 Web application firewalls have a difficult job trying to make sense of data that passes by, without any knowledge of the application and its business logic. The protection they provide comes from having an independent layer of security on the outside. Because data validation is done twice, security can be increased without having to touch the application. In some cases, however, the fact that everything is done twice brings problems. Problems can arise in the areas where the communication protocols are not well specified, or where either the device or the application do things that are not in the specification. In such cases it may be possible to design payload that will be interpreted in one way by one device and in another by the other device. This problem is better known as Impedance Mismatch. It can be exploited to evade the security devices.
