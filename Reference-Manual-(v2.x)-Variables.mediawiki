@@ -423,7 +423,7 @@ If there’s been an error during request body parsing, the variable will contai
 <code>SecRule REQBODY_ERROR_MSG "failed to parse" "id:40"</code>
 
 == REQBODY_PROCESSOR ==
-Contains the name of the currently used request body processor. The possible values are URLENCODED, MULTIPART, and XML.
+Contains the name of the currently used request body processor. If set, the possible values are URLENCODED, MULTIPART, XML, and JSON.
 
 <pre>
 SecRule REQBODY_PROCESSOR "^XML$ chain,id:41 
