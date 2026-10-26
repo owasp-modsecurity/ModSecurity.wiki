@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Google Summer of Code 2016 ideas](https://www.modsecurity.org/docs/8-archive/8-1-gsoc-2016-ideas/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/8-archive/8-1-gsoc-2016-ideas.md); pull requests are welcome.
+
+---
+
 Below are a number of suggestions for students interested in the ModSecurity project during Google Summer of Code. These are just suggestions, feel free to submit your own proposal. If you are looking for more information (or just someone to talk to about ideas) feel free to email security [at] modsecurity.org, join #Modsecurity on freenode, join the mailing lists, or open a github ticket! We look forward to working with you. 
 - @csanders-git and @zimmerle
 

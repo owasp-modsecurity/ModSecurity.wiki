@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Debugging ModSecurity](https://www.modsecurity.org/docs/5-troubleshooting/5-1-debugging/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/5-troubleshooting/5-1-debugging.md); pull requests are welcome.
+
+---
+
 This page contains information about how to debug ModSecurity. This is not a complete guide or a developer guide, this contains basic information that may help the bug reporting process. Sometimes reproducing problems is not easy due to platform specific issues or even configurations. It is even worse when log files do not contain a specific reference to what might be leading ModSecurity to fail (process is killed before log is saved for instance). In this kind of situation we recommend the utilization of tools such as GDB, which is able to acquire details on the faulty function. 
 
 Here we explain some debugging techniques that are applicable to Nginx and Apache in a Linux environment. Debugging in other platforms are is possible, however, they are not covered by this specific post. For more information about IIS, visit the [IIS Troubleshooting guide](https://github.com/SpiderLabs/ModSecurity/wiki/IIS-Troubleshooting). 

@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Migrating from v2 to v3](https://www.modsecurity.org/docs/6-migration/6-1-migrating-from-2x-to-3x/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/6-migration/6-1-migrating-from-2x-to-3x.md); pull requests are welcome.
+
+---
+
 # ModSecurity version 3 Release Candidate 1
 
 This wikipage highlights some of the updates between the latest ModSecurity version 2, v3 earlier codebases and the released RC1.

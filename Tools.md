@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Tools](https://www.modsecurity.org/docs/7-development/7-3-tools/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/7-development/7-3-tools.md); pull requests are welcome.
+
+---
+
 # Other Tools
 
 * [[modsecparser | https://github.com/Ixolit/modsecparser]] - Audit Log Trailer, inserts into PostgreSQL

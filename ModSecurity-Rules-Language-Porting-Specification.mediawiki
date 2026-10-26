@@ -1,3 +1,9 @@
+'''⚠️ This wiki is deprecated.''' The ModSecurity documentation has moved to '''[https://www.modsecurity.org/docs/ www.modsecurity.org/docs]''' and this wiki is no longer updated.
+
+This page now lives at [https://www.modsecurity.org/docs/6-migration/6-3-rules-language-porting/ SecLang specification]. Found something outdated or wrong? Edit its source at [https://github.com/owasp-modsecurity/documentation/blob/main/content/6-migration/6-3-rules-language-porting.md owasp-modsecurity/documentation]; pull requests are welcome.
+
+----
+
 = ModSecurity Rules Language Porting Specification =
 This document's aim is to list the minimum ModSecurity Rules Language items which must be implemented by porting projects.  These items are considered '''Level 1: Core Features'''.  It may not be possible to properly implement all ModSecurity capabilities (Lua API, Persistent Storage, etc...) in porting efforts.  These are considered '''Level 2: Advanced Features'''.
 

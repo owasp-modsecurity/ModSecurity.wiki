@@ -1,3 +1,9 @@
+'''⚠️ This wiki is deprecated.''' The ModSecurity documentation has moved to '''[https://www.modsecurity.org/docs/ www.modsecurity.org/docs]''' and this wiki is no longer updated.
+
+This page now lives at [https://www.modsecurity.org/docs/6-migration/6-2-migrating-from-1x-to-2x/ Migrating from v1 to v2]. Found something outdated or wrong? Edit its source at [https://github.com/owasp-modsecurity/documentation/blob/main/content/6-migration/6-2-migrating-from-1x-to-2x.md owasp-modsecurity/documentation]; pull requests are welcome.
+
+----
+
 =ModSecurity Migration Matrix=
 If you are already using an older version of ModSecurity and want to upgrade/migrate your existing custom rules, you will need to ensure that you properly translate all of your Directives to their corresponding 2.x counterparts.  Some directives have simply changed names, however some directives actually behave differently so it is important that you also review the entire 2.0 Reference Manual.
 

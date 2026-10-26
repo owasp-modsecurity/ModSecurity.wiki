@@ -1,0 +1,1 @@
+⚠️ This wiki is deprecated and no longer updated. The current ModSecurity documentation is at **https://www.modsecurity.org/docs/**; its source is at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation), where pull requests are welcome.

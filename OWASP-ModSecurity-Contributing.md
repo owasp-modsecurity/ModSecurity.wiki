@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Contributing](https://www.modsecurity.org/docs/7-development/7-1-contributing/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/7-development/7-1-contributing.md); pull requests are welcome.
+
+---
+
 # Contributing and Development Guidelines
 
 ModSecurity has a long history but it was only in January 2024 that it has been transferred to OWASP. When OWASP ModSecurity started, there was no development community and we are now building this community from the ground up.

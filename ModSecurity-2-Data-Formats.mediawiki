@@ -1,3 +1,9 @@
+'''⚠️ This wiki is deprecated.''' The ModSecurity documentation has moved to '''[https://www.modsecurity.org/docs/ www.modsecurity.org/docs]''' and this wiki is no longer updated.
+
+This page now lives at [https://www.modsecurity.org/docs/4-logging/ Logging and Data Formats]. Found something outdated or wrong? Edit its source at [https://github.com/owasp-modsecurity/documentation owasp-modsecurity/documentation]; pull requests are welcome.
+
+----
+
 =ModSecurity 2 Data Formats=
 
 Version 2.5.10-dev5 (March 22, 2011)

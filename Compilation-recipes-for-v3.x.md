@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Distribution packages for libModSecurity v3](https://www.modsecurity.org/docs/2-installation/2-4-distribution-recipes/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/2-installation/2-4-distribution-recipes.md); pull requests are welcome.
+
+---
+
 
 This Wiki page contains "copy & paste" recipes to compile libModSecurity (and connectors) in your favorite Linux distribution.
 

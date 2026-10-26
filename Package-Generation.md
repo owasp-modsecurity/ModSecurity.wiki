@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [Building distribution packages](https://www.modsecurity.org/docs/2-installation/2-7-package-generation/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/2-installation/2-7-package-generation.md); pull requests are welcome.
+
+---
+
 It is very common the need for the generation of customized ModSecurity packages. The need for custom package may be a consequence of the need for new version of ModSecurity, that is not yet available on a given distribution. Or a simple need for a version with specifics configurations/build options.
 
 In this Wiki page, we collect information given by the community on how to generate the packages. Including the packages recipes.

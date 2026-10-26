@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [libModSecurity v3 early release-candidate notes](https://www.modsecurity.org/docs/8-archive/8-2-v3-earlier-rc1-notes/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/8-archive/8-2-v3-earlier-rc1-notes.md); pull requests are welcome.
+
+---
+
 # What is the version 3 earlier release candidate
 
 **ModSecurity version 3 (earlier-rc1) was not released yet.** This wikipage highlights the most important differences between ModSecurity version 2 and v3-erc1 (earlier release candidate 1) **[to be released]**.

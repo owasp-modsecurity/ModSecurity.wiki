@@ -1,3 +1,9 @@
+> **⚠️ This wiki is deprecated.** The ModSecurity documentation has moved to **https://www.modsecurity.org/docs/** and this wiki is no longer updated.
+>
+> This page now lives at [IIS Troubleshooting](https://www.modsecurity.org/docs/5-troubleshooting/5-2-iis-troubleshooting/). Found something outdated or wrong? Edit its source at [owasp-modsecurity/documentation](https://github.com/owasp-modsecurity/documentation/blob/main/content/5-troubleshooting/5-2-iis-troubleshooting.md); pull requests are welcome.
+
+---
+
 This topic introduces tools and options to troubleshooting the IIS version of ModSecurity. It covers the installation process but it was not only limited to that.
 
 # Running the installer in verbose mode
